@@ -20,6 +20,7 @@ redirect_from:
   </p>
   <div class="home-hero__actions">
     <a class="btn" href="/cv/">CV</a>
+    <a class="btn btn--inverse" href="/projects/">Projects</a>
     <a class="btn btn--inverse" href="/publications/">Thesis</a>
     <a class="btn btn--inverse" href="https://github.com/ArshiaRazavi">GitHub</a>
     <a class="btn btn--inverse" href="mailto:razavi.arshia@gmail.com">Email</a>
