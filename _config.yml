@@ -11,10 +11,10 @@ locale                   : "en-US"
 title: "Arshia Razavi"
 title_separator          : "-"
 name                     : &name "Arshia Razavi"
-description: "Explore Arshia Razavi's work in computational neuroscience, AI, and physics, including cutting-edge research and projects in neural networks and intelligent systems."
+description: "Arshia Razavi: physicist turned software engineer building ML and data systems at AltaML. M.Sc. Physics (UCalgary), interested in quantitative research, quant development and research engineering."
 url                      : https://arshiarazavi.github.io # the base hostname & protocol for your site e.g. "https://mmistakes.github.io"
 baseurl                  : "" # the subpath of your site, e.g. "/blog"
-keywords: "neuroscience, AI, physics, computational neuroscience, brain networks, machine learning, neural modeling, AI research"
+keywords: "Arshia Razavi, software engineer, machine learning, LLM evaluation, quantitative research, quant developer, research engineer, physics, stochastic modeling, spiking neural networks"
 repository               : "arshiarazavi/arshiarazavi.github.io"
 
 # Site Author - The following control what appear as part of the author content on the side bar.
